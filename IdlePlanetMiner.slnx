@@ -1,3 +1,7 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="AGENTS.md" />
+  </Folder>
   <Project Path="IdlePlanetMiner.Console/IdlePlanetMiner.Console.csproj" />
+  <Project Path="IdlePlanetMiner.Tests/IdlePlanetMiner.Tests.csproj" Id="4b814bb7-9608-4093-b98a-d96bb5ea84bb" />
 </Solution>
