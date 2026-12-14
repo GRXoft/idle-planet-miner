@@ -1,0 +1,106 @@
+[
+    {
+      "name": "Copper",
+      "value": "$1"
+    },
+    {
+      "name": "Iron",
+      "value": "$2"
+    },
+    {
+      "name": "Lead",
+      "value": "$4"
+    },
+    {
+      "name": "Silica",
+      "value": "$8"
+    },
+    {
+      "name": "Aluminum",
+      "value": "$17"
+    },
+    {
+      "name": "Silver",
+      "value": "$36"
+    },
+    {
+      "name": "Gold",
+      "value": "$75"
+    },
+    {
+      "name": "Diamond",
+      "value": "$160"
+    },
+    {
+      "name": "Platinum",
+      "value": "$340"
+    },
+    {
+      "name": "Titanium",
+      "value": "$730"
+    },
+    {
+      "name": "Iridium",
+      "value": "$1.60K"
+    },
+    {
+      "name": "Palladium",
+      "value": "$3.50K"
+    },
+    {
+      "name": "Osmium",
+      "value": "$7.80K"
+    },
+    {
+      "name": "Rhodium",
+      "value": "$17.50K"
+    },
+    {
+      "name": "Inerton",
+      "value": "$40.00K"
+    },
+    {
+      "name": "Quadium",
+      "value": "$92.00K"
+    },
+    {
+      "name": "Scrith",
+      "value": "$215.00K"
+    },
+    {
+      "name": "Uru",
+      "value": "$510.00K"
+    },
+    {
+      "name": "Vibranium",
+      "value": "$1.25M"
+    },
+    {
+      "name": "Aether",
+      "value": "$3.20M"
+    },
+    {
+      "name": "Viterium",
+      "value": "$9.00M"
+    },
+    {
+      "name": "Xynium",
+      "value": "$28.00M"
+    },
+    {
+      "name": "Quolium",
+      "value": "$90.00M"
+    },
+    {
+      "name": "Luterium",
+      "value": "$300.00M"
+    },
+    {
+      "name": "Wraith",
+      "value": "$1.10B"
+    },
+    {
+      "name": "Aqualite",
+      "value": "$4.30B"
+    }
+  ]
