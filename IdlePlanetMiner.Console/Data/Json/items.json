@@ -1,1 +1,661 @@
-[]
+[
+    {
+        "name": "Copper Wire",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": null,
+            "cost": "$TODO",
+            "ingredients": {
+                "Copper Bar": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Iron Nail",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Copper Wire",
+            "cost": "$TODO",
+            "ingredients": {
+                "Iron Bar": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Battery",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Iron Nail",
+            "cost": "$TODO",
+            "ingredients": {
+                "Copper Wire": "TODO",
+                "Copper Bar": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Hammer",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Battery",
+            "cost": "$TODO",
+            "ingredients": {
+                "Iron Nail": "TODO",
+                "Iron Bar": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Glass",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Hammer",
+            "cost": "$TODO",
+            "ingredients": {
+                "Silicon Bar": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Circuit",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Glass",
+            "cost": "$TODO",
+            "ingredients": {
+                "Silicon Bar": "TODO",
+                "Aluminum Bar": "TODO",
+                "Copper Wire": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Lens",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Circuit",
+            "cost": "$TODO",
+            "ingredients": {
+                "Glass": "TODO",
+                "Silver Bar": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Laser",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Lens",
+            "cost": "$TODO",
+            "ingredients": {
+                "Gold Bar": "TODO",
+                "Lens": "TODO",
+                "Iron Bar": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Basic Computer",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Laser",
+            "cost": "$TODO",
+            "ingredients": {
+                "Circuit": "TODO",
+                "Silver Bar": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Solar Panel",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Basic Computer",
+            "cost": "$TODO",
+            "ingredients": {
+                "Circuit": "TODO",
+                "Glass": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Laser Torch",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Solar Panel",
+            "cost": "$TODO",
+            "ingredients": {
+                "Bronze Bar": "TODO",
+                "Laser": "TODO",
+                "Lens": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Advanced Battery",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Laser Torch",
+            "cost": "$TODO",
+            "ingredients": {
+                "Steel Bar": "TODO",
+                "Battery": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Thermal Scanner",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Advanced Battery",
+            "cost": "$TODO",
+            "ingredients": {
+                "Platinum Bar": "TODO",
+                "Laser": "TODO",
+                "Glass": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Advanced Computer",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Thermal Scanner",
+            "cost": "$TODO",
+            "ingredients": {
+                "Circuit": "TODO",
+                "Silver Bar": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Navigation Module",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Advanced Computer",
+            "cost": "$TODO",
+            "ingredients": {
+                "Laser Torch": "TODO",
+                "Thermal Scanner": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Plasma Torch",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Navigation Module",
+            "cost": "$TODO",
+            "ingredients": {
+                "Iridium Bar": "TODO",
+                "Laser Torch": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Radio Tower",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Plasma Torch",
+            "cost": "$TODO",
+            "ingredients": {
+                "Platinum Bar": "TODO",
+                "Aluminum Bar": "TODO",
+                "Titanium Bar": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Telescope",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Radio Tower",
+            "cost": "$TODO",
+            "ingredients": {
+                "Lens": "TODO",
+                "Advanced Computer": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Satellite Dish",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Telescope",
+            "cost": "$TODO",
+            "ingredients": {
+                "Steel Bar": "TODO",
+                "Platinum Bar": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Motor",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Satellite Dish",
+            "cost": "$TODO",
+            "ingredients": {
+                "Bronze Bar": "TODO",
+                "Hammer": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Accumulator",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Motor",
+            "cost": "$TODO",
+            "ingredients": {
+                "Osmium Bar": "TODO",
+                "Advanced Battery": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Nuclear Capsule",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Accumulator",
+            "cost": "$TODO",
+            "ingredients": {
+                "Rhodium Bar": "TODO",
+                "Plasma Torch": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Wind Turbine",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Nuclear Capsule",
+            "cost": "$TODO",
+            "ingredients": {
+                "Aluminum Bar": "TODO",
+                "Motor": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Space Probe",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Wind Turbine",
+            "cost": "$TODO",
+            "ingredients": {
+                "Satellite Dish": "TODO",
+                "Solar Panel": "TODO",
+                "Telescope": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Nuclear Reactor",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Space Probe",
+            "cost": "$TODO",
+            "ingredients": {
+                "Iridium Bar": "TODO",
+                "Nuclear Capsule": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Collider",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Nuclear Reactor",
+            "cost": "$TODO",
+            "ingredients": {
+                "Inerton Alloy": "TODO",
+                "Quadium Alloy": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Gravity Chamber",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Collider",
+            "cost": "$TODO",
+            "ingredients": {
+                "Advanced Computer": "TODO",
+                "Nuclear Reactor": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Robot",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Gravity Chamber",
+            "cost": "$TODO",
+            "ingredients": {
+                "Advanced Computer": "TODO",
+                "Nuclear Reactor": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Fusion Capsule",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Robot",
+            "cost": "$TODO",
+            "ingredients": {
+                "Uru Alloy": "TODO",
+                "Vibranium Alloy": "TODO",
+                "Nuclear Capsule": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Teleporter",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Fusion Capsule",
+            "cost": "$TODO",
+            "ingredients": {
+                "Navigation Module": "TODO",
+                "Gravity Chamber": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Fusion Reactor",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Teleporter",
+            "cost": "$TODO",
+            "ingredients": {
+                "Collider": "TODO",
+                "Nuclear Reactor": "TODO",
+                "Fusion Capsule": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Subspace Relay",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Fusion Reactor",
+            "cost": "$TODO",
+            "ingredients": {
+                "Space Probe": "TODO",
+                "Satellite Dish": "TODO",
+                "Teleporter": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Advanced Robot",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Subspace Relay",
+            "cost": "$TODO",
+            "ingredients": {
+                "Robot": "TODO",
+                "Fusion Reactor": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Advanced Teleporter",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Advanced Robot",
+            "cost": "$TODO",
+            "ingredients": {
+                "Subspace Relay": "TODO",
+                "Xynium Alloy": "TODO",
+                "Teleporter": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Quantum CPU",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Advanced Teleporter",
+            "cost": "$TODO",
+            "ingredients": {
+                "Quolium Alloy": "TODO",
+                "Advanced Robot": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Deflector Shield",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Quantum CPU",
+            "cost": "$TODO",
+            "ingredients": {
+                "Luterium Alloy": "TODO",
+                "Advanced Teleporter": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Warp Core",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Deflector Shield",
+            "cost": "$TODO",
+            "ingredients": {
+                "Wind Turbine": "TODO",
+                "Fusion Reactor": "TODO",
+                "Quantum CPU": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Deep Space Scanner",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Warp Core",
+            "cost": "$TODO",
+            "ingredients": {
+                "Advanced Battery": "TODO",
+                "Aqualite Alloy": "TODO",
+                "Deflector Shield": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Antimatter Cell",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Deep Space Scanner",
+            "cost": "$TODO",
+            "ingredients": {
+                "Nuclear Reactor": "TODO",
+                "Platinum Bar": "TODO",
+                "Warp Core": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Atmospheric Processor",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Antimatter Cell",
+            "cost": "$TODO",
+            "ingredients": {
+                "Quantum CPU": "TODO",
+                "Iridium Bar": "TODO",
+                "Deep Space Scanner": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Orbital Dock",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Atmospheric Processor",
+            "cost": "$TODO",
+            "ingredients": {
+                "Warp Core": "TODO",
+                "Wraith Alloy": "TODO",
+                "Antimatter Cell": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Solar Collector",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Orbital Dock",
+            "cost": "$0",
+            "ingredients": {
+                "Deflector Shield": "TODO",
+                "Solar Panel": "TODO",
+                "Deep Space Scanner": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Phase Gate",
+        "value": "$TODO",
+        "recipe": {
+            "research": [
+                "Crafter"
+            ],
+            "predecessor": "Solar Collector",
+            "cost": "$TODO",
+            "ingredients": {
+                "Deep Space Scanner": "TODO",
+                "Advanced Teleporter": "TODO",
+                "Orbital Dock": "TODO"
+            }
+        }
+    }
+]

@@ -1,5 +1,8 @@
-﻿namespace IdlePlanetMiner.Console.Data.Json;
+﻿using System.Diagnostics;
 
+namespace IdlePlanetMiner.Console.Data.Json;
+
+[DebuggerDisplay("{Name,nq}")]
 public class Alloy : IAlloy
 {
     public Recipe? AlternativeRecipe { get; set; }
@@ -10,7 +13,9 @@ public class Alloy : IAlloy
 
     public required string Value { get; set; }
 
+    [DebuggerBrowsable(DebuggerBrowsableState.Never)]
     IRecipe? ICraftable.AlternativeRecipe => AlternativeRecipe;
 
+    [DebuggerBrowsable(DebuggerBrowsableState.Never)]
     IRecipe ICraftable.Recipe => Recipe;
 }

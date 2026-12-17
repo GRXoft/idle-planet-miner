@@ -1,1 +1,457 @@
-[]
+[
+    {
+        "name": "Copper Bar",
+        "value": "$1.45K",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": null,
+            "cost": "TODO",
+            "ingredients": {
+                "Copper": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Iron Bar",
+        "value": "$3.00K",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Copper Bar",
+            "cost": "TODO",
+            "ingredients": {
+                "Iron": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Lead Bar",
+        "value": "$6.10K",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Iron Bar",
+            "cost": "TODO",
+            "ingredients": {
+                "Lead": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Silicon Bar",
+        "value": "$12.50K",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Lead Bar",
+            "cost": "TODO",
+            "ingredients": {
+                "Silicon": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Aluminum Bar",
+        "value": "$27.60K",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Silicon Bar",
+            "cost": "TODO",
+            "ingredients": {
+                "Aluminum": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Silver Bar",
+        "value": "$60.00K",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Aluminum Bar",
+            "cost": "TODO",
+            "ingredients": {
+                "Silver": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Gold Bar",
+        "value": "$120.00K",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Silver Bar",
+            "cost": "TODO",
+            "ingredients": {
+                "Gold": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Bronze Bar",
+        "value": "$234.00K",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Gold Bar",
+            "cost": "TODO",
+            "ingredients": {
+                "Silver": "TODO",
+                "Copper Bar": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Steel Bar",
+        "value": "$340.00K",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Bronze Bar",
+            "cost": "TODO",
+            "ingredients": {
+                "Lead Bar": "TODO",
+                "Iron Bar": "TODO"
+            }
+        },
+        "alternativeRecipe": {
+            "research": [
+                "Smelter",
+                "Steel Bar Alternate Recipe"
+            ],
+            "predecessor": "Bronze Bar",
+            "cost": "TODO",
+            "ingredients": {
+                "Diamond": "TODO",
+                "Iron Bar": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Platinum Bar",
+        "value": "$780.00K",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Steel Bar",
+            "cost": "TODO",
+            "ingredients": {
+                "Gold Bar": "TODO",
+                "Platinum": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Titanium Bar",
+        "value": "$1.63M",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Platinum Bar",
+            "cost": "TODO",
+            "ingredients": {
+                "Bronze Bar": "TODO",
+                "Titanium": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Iridium Bar",
+        "value": "$3.11M",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Titanium Bar",
+            "cost": "TODO",
+            "ingredients": {
+                "Steel Bar": "TODO",
+                "Iridium": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Palladium Bar",
+        "value": "$7.00M",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Iridium Bar",
+            "cost": "TODO",
+            "ingredients": {
+                "Platinum Bar": "TODO",
+                "Palladium": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Osmium Bar",
+        "value": "$14.50M",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Palladium Bar",
+            "cost": "TODO",
+            "ingredients": {
+                "Titanium Bar": "TODO",
+                "Osmium": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Rhodium Bar",
+        "value": "$31.00M",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Osmium Bar",
+            "cost": "TODO",
+            "ingredients": {
+                "Iridium Bar": "TODO",
+                "Rhodium": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Inerton Alloy",
+        "value": "$68.00M",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Rhodium Bar",
+            "cost": "TODO",
+            "ingredients": {
+                "Palladium Bar": "TODO",
+                "Inerton": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Quadium Alloy",
+        "value": "$152.00M",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Inerton Alloy",
+            "cost": "TODO",
+            "ingredients": {
+                "Osmium Bar": "TODO",
+                "Quadium": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Scrith Alloy",
+        "value": "$352.00M",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Quadium Alloy",
+            "cost": "TODO",
+            "ingredients": {
+                "Rhodium Bar": "TODO",
+                "Scrith": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Uru Alloy",
+        "value": "$832.00M",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Scrith Alloy",
+            "cost": "TODO",
+            "ingredients": {
+                "Inerton Alloy": "TODO",
+                "Uru": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Vibranium Alloy",
+        "value": "$2.05B",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Uru Alloy",
+            "cost": "TODO",
+            "ingredients": {
+                "Quadium Alloy": "TODO",
+                "Vibranium": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Aether Alloy",
+        "value": "$5.12B",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Vibranium Alloy",
+            "cost": "TODO",
+            "ingredients": {
+                "Scrith Alloy": "TODO",
+                "Aether": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Viterium Alloy",
+        "value": "$15.50B",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Aether Alloy",
+            "cost": "TODO",
+            "ingredients": {
+                "Uru Alloy": "TODO",
+                "Viterium": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Xynium Alloy",
+        "value": "$48.00B",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Viterium Alloy",
+            "cost": "TODO",
+            "ingredients": {
+                "Vibranium Alloy": "TODO",
+                "Xynium": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Quolium Alloy",
+        "value": "$160.00B",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Xynium Alloy",
+            "cost": "TODO",
+            "ingredients": {
+                "Aether Alloy": "TODO",
+                "Quolium": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Luterium Alloy",
+        "value": "$600.00B",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Quolium Alloy",
+            "cost": "TODO",
+            "ingredients": {
+                "Viterium Alloy": "TODO",
+                "Luterium": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Wraith Alloy",
+        "value": "$2.40T",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Luterium Alloy",
+            "cost": "TODO",
+            "ingredients": {
+                "Xynium Alloy": "TODO",
+                "Wraith": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Aqualite Alloy",
+        "value": "$17.50T",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Wraith Alloy",
+            "cost": "TODO",
+            "ingredients": {
+                "Quolium Alloy": "TODO",
+                "Aqualite": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Opalite Alloy",
+        "value": "$277.00T",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Aqualite Alloy",
+            "cost": "TODO",
+            "ingredients": {
+                "Wraith Alloy": "TODO",
+                "Opalite": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Celestite Alloy",
+        "value": "$1.20q",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Opalite Alloy",
+            "cost": "$70.00T",
+            "ingredients": {
+                "Aqualite Alloy": "TODO",
+                "Celestite": "TODO"
+            }
+        }
+    },
+    {
+        "name": "Ignium Alloy",
+        "value": "$11.00q",
+        "recipe": {
+            "research": [
+                "Smelter"
+            ],
+            "predecessor": "Celestite Alloy",
+            "cost": "$120.00T",
+            "ingredients": {
+                "Opalite Alloy": "TODO",
+                "Ignium": "TODO"
+            }
+        }
+    }
+]

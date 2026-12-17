@@ -4,12 +4,12 @@ namespace IdlePlanetMiner.Console.Data.Json;
 
 public class JsonDataReader : IDataReader
 {
-    private const string AlloysFilePath = FilePathRoot + "alloys.json";
-    private const string FilePathRoot = "./Data/Json/";
-    private const string ItemsFilePath = FilePathRoot + "items.json";
-    private const string OresFilePath = FilePathRoot + "ores.json";
-    private const string PlanetsFilePath = FilePathRoot + "planets.json";
-    private const string ProjectsFilePath = FilePathRoot + "projects.json";
+    private const string AlloysFilePath = Root + "alloys.json";
+    private const string ItemsFilePath = Root + "items.json";
+    private const string OresFilePath = Root + "ores.json";
+    private const string PlanetsFilePath = Root + "planets.json";
+    private const string ProjectsFilePath = Root + "projects.json";
+    private const string Root = "./Data/Json/";
 
     private static readonly JsonSerializerOptions _serializerOptions = new()
     {
@@ -22,18 +22,18 @@ public class JsonDataReader : IDataReader
     {
         return new Data
         {
-            Alloys = await ReadAsync<Alloy>(AlloysFilePath, cancellationToken),
-            Items = await ReadAsync<Item>(ItemsFilePath, cancellationToken),
-            Ores = await ReadAsync<Ore>(OresFilePath, cancellationToken),
-            Planets = await ReadAsync<Planet>(PlanetsFilePath, cancellationToken),
-            Projects = await ReadAsync<Project>(ProjectsFilePath, cancellationToken)
+            Alloys = await ReadAsync<List<Alloy>>(AlloysFilePath, cancellationToken),
+            Items = await ReadAsync<List<Item>>(ItemsFilePath, cancellationToken),
+            Ores = await ReadAsync<List<Ore>>(OresFilePath, cancellationToken),
+            Planets = await ReadAsync<List<Planet>>(PlanetsFilePath, cancellationToken),
+            Projects = await ReadAsync<List<Project>>(ProjectsFilePath, cancellationToken)
         };
     }
 
-    private static async Task<List<T>> ReadAsync<T>(string filePath, CancellationToken cancellationToken = default)
+    private static async Task<T> ReadAsync<T>(string filePath, CancellationToken cancellationToken = default)
     {
         using var stream = File.OpenRead(filePath);
-        var collection = await JsonSerializer.DeserializeAsync<List<T>>(stream, _serializerOptions, cancellationToken);
-        return collection ?? throw new InvalidOperationException($"Data in '{filePath}' is corrupted.");
+        var data = await JsonSerializer.DeserializeAsync<T>(stream, _serializerOptions, cancellationToken);
+        return data ?? throw new InvalidOperationException($"Data in '{filePath}' is corrupted.");
     }
 }

@@ -1,4 +1,6 @@
-﻿namespace IdlePlanetMiner.Console.Data.Json;
+﻿using System.Diagnostics;
+
+namespace IdlePlanetMiner.Console.Data.Json;
 
 public class Data : IData
 {
@@ -12,13 +14,18 @@ public class Data : IData
 
     public List<Project> Projects { get; set; } = [];
 
+    [DebuggerBrowsable(DebuggerBrowsableState.Never)]
     IReadOnlyCollection<IAlloy> IData.Alloys => Alloys;
 
+    [DebuggerBrowsable(DebuggerBrowsableState.Never)]
     IReadOnlyCollection<IItem> IData.Items => Items;
 
+    [DebuggerBrowsable(DebuggerBrowsableState.Never)]
     IReadOnlyCollection<IOre> IData.Ores => Ores;
 
+    [DebuggerBrowsable(DebuggerBrowsableState.Never)]
     IReadOnlyCollection<IPlanet> IData.Planets => Planets;
 
+    [DebuggerBrowsable(DebuggerBrowsableState.Never)]
     IReadOnlyCollection<IProject> IData.Projects => Projects;
 }
