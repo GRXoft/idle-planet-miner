@@ -9,7 +9,7 @@
             "predecessor": null,
             "cost": "$TODO",
             "ingredients": {
-                "Copper Bar": "TODO"
+                "Copper Bar": "2"
             }
         }
     },
@@ -23,7 +23,7 @@
             "predecessor": "Copper Wire",
             "cost": "$TODO",
             "ingredients": {
-                "Iron Bar": "TODO"
+                "Iron Bar": "2"
             }
         }
     },
@@ -37,8 +37,8 @@
             "predecessor": "Iron Nail",
             "cost": "$TODO",
             "ingredients": {
-                "Copper Wire": "TODO",
-                "Copper Bar": "TODO"
+                "Copper Wire": "1",
+                "Copper Bar": "4"
             }
         }
     },
@@ -52,8 +52,8 @@
             "predecessor": "Battery",
             "cost": "$TODO",
             "ingredients": {
-                "Iron Nail": "TODO",
-                "Iron Bar": "TODO"
+                "Iron Nail": "1",
+                "Iron Bar": "2"
             }
         }
     },
@@ -67,7 +67,7 @@
             "predecessor": "Hammer",
             "cost": "$TODO",
             "ingredients": {
-                "Silicon Bar": "TODO"
+                "Silicon Bar": "4"
             }
         }
     },
@@ -81,9 +81,9 @@
             "predecessor": "Glass",
             "cost": "$TODO",
             "ingredients": {
-                "Silicon Bar": "TODO",
-                "Aluminum Bar": "TODO",
-                "Copper Wire": "TODO"
+                "Silicon Bar": "2",
+                "Aluminum Bar": "2",
+                "Copper Wire": "4"
             }
         }
     },
@@ -97,8 +97,8 @@
             "predecessor": "Circuit",
             "cost": "$TODO",
             "ingredients": {
-                "Glass": "TODO",
-                "Silver Bar": "TODO"
+                "Glass": "1",
+                "Silver Bar": "2"
             }
         }
     },
@@ -112,9 +112,9 @@
             "predecessor": "Lens",
             "cost": "$TODO",
             "ingredients": {
-                "Gold Bar": "TODO",
-                "Lens": "TODO",
-                "Iron Bar": "TODO"
+                "Gold Bar": "2",
+                "Lens": "1",
+                "Iron Bar": "4"
             }
         }
     },
@@ -128,8 +128,8 @@
             "predecessor": "Laser",
             "cost": "$TODO",
             "ingredients": {
-                "Circuit": "TODO",
-                "Silver Bar": "TODO"
+                "Circuit": "2",
+                "Silver Bar": "2"
             }
         }
     },
@@ -143,8 +143,8 @@
             "predecessor": "Basic Computer",
             "cost": "$TODO",
             "ingredients": {
-                "Circuit": "TODO",
-                "Glass": "TODO"
+                "Circuit": "2",
+                "Glass": "4"
             }
         }
     },
@@ -158,9 +158,9 @@
             "predecessor": "Solar Panel",
             "cost": "$TODO",
             "ingredients": {
-                "Bronze Bar": "TODO",
-                "Laser": "TODO",
-                "Lens": "TODO"
+                "Bronze Bar": "2",
+                "Laser": "1",
+                "Lens": "2"
             }
         }
     },
@@ -174,8 +174,8 @@
             "predecessor": "Laser Torch",
             "cost": "$TODO",
             "ingredients": {
-                "Steel Bar": "TODO",
-                "Battery": "TODO"
+                "Steel Bar": "8",
+                "Battery": "12"
             }
         }
     },
@@ -189,9 +189,9 @@
             "predecessor": "Advanced Battery",
             "cost": "$TODO",
             "ingredients": {
-                "Platinum Bar": "TODO",
-                "Laser": "TODO",
-                "Glass": "TODO"
+                "Platinum Bar": "2",
+                "Laser": "1",
+                "Glass": "2"
             }
         }
     },
@@ -205,8 +205,8 @@
             "predecessor": "Thermal Scanner",
             "cost": "$TODO",
             "ingredients": {
-                "Circuit": "TODO",
-                "Silver Bar": "TODO"
+                "Circuit": "2",
+                "Silver Bar": "2"
             }
         }
     },
@@ -220,8 +220,8 @@
             "predecessor": "Advanced Computer",
             "cost": "$TODO",
             "ingredients": {
-                "Laser Torch": "TODO",
-                "Thermal Scanner": "TODO"
+                "Laser Torch": "1",
+                "Thermal Scanner": "1"
             }
         }
     },
@@ -235,8 +235,8 @@
             "predecessor": "Navigation Module",
             "cost": "$TODO",
             "ingredients": {
-                "Iridium Bar": "TODO",
-                "Laser Torch": "TODO"
+                "Iridium Bar": "6",
+                "Laser Torch": "2"
             }
         }
     },
@@ -250,9 +250,9 @@
             "predecessor": "Plasma Torch",
             "cost": "$TODO",
             "ingredients": {
-                "Platinum Bar": "TODO",
-                "Aluminum Bar": "TODO",
-                "Titanium Bar": "TODO"
+                "Platinum Bar": "30",
+                "Aluminum Bar": "60",
+                "Titanium Bar": "20"
             }
         }
     },
@@ -266,8 +266,8 @@
             "predecessor": "Radio Tower",
             "cost": "$TODO",
             "ingredients": {
-                "Lens": "TODO",
-                "Advanced Computer": "TODO"
+                "Lens": "8",
+                "Advanced Computer": "1"
             }
         }
     },
@@ -281,8 +281,8 @@
             "predecessor": "Telescope",
             "cost": "$TODO",
             "ingredients": {
-                "Steel Bar": "TODO",
-                "Platinum Bar": "TODO"
+                "Steel Bar": "60",
+                "Platinum Bar": "12"
             }
         }
     },
@@ -296,8 +296,8 @@
             "predecessor": "Satellite Dish",
             "cost": "$TODO",
             "ingredients": {
-                "Bronze Bar": "TODO",
-                "Hammer": "TODO"
+                "Bronze Bar": "200",
+                "Hammer": "80"
             }
         }
     },
@@ -311,8 +311,8 @@
             "predecessor": "Motor",
             "cost": "$TODO",
             "ingredients": {
-                "Osmium Bar": "TODO",
-                "Advanced Battery": "TODO"
+                "Osmium Bar": "8",
+                "Advanced Battery": "1"
             }
         }
     },
@@ -326,8 +326,8 @@
             "predecessor": "Accumulator",
             "cost": "$TODO",
             "ingredients": {
-                "Rhodium Bar": "TODO",
-                "Plasma Torch": "TODO"
+                "Rhodium Bar": "2",
+                "Plasma Torch": "1"
             }
         }
     },
@@ -341,8 +341,8 @@
             "predecessor": "Nuclear Capsule",
             "cost": "$TODO",
             "ingredients": {
-                "Aluminum Bar": "TODO",
-                "Motor": "TODO"
+                "Aluminum Bar": "120",
+                "Motor": "1"
             }
         }
     },
@@ -356,9 +356,9 @@
             "predecessor": "Wind Turbine",
             "cost": "$TODO",
             "ingredients": {
-                "Satellite Dish": "TODO",
-                "Solar Panel": "TODO",
-                "Telescope": "TODO"
+                "Satellite Dish": "1",
+                "Solar Panel": "10",
+                "Telescope": "1"
             }
         }
     },
@@ -372,8 +372,8 @@
             "predecessor": "Space Probe",
             "cost": "$TODO",
             "ingredients": {
-                "Iridium Bar": "TODO",
-                "Nuclear Capsule": "TODO"
+                "Iridium Bar": "120",
+                "Nuclear Capsule": "1"
             }
         }
     },
@@ -387,8 +387,8 @@
             "predecessor": "Nuclear Reactor",
             "cost": "$TODO",
             "ingredients": {
-                "Inerton Alloy": "TODO",
-                "Quadium Alloy": "TODO"
+                "Inerton Alloy": "200",
+                "Quadium Alloy": "40"
             }
         }
     },
@@ -402,8 +402,8 @@
             "predecessor": "Collider",
             "cost": "$TODO",
             "ingredients": {
-                "Advanced Computer": "TODO",
-                "Nuclear Reactor": "TODO"
+                "Advanced Computer": "24",
+                "Nuclear Reactor": "1"
             }
         }
     },
@@ -417,8 +417,8 @@
             "predecessor": "Gravity Chamber",
             "cost": "$TODO",
             "ingredients": {
-                "Advanced Computer": "TODO",
-                "Nuclear Reactor": "TODO"
+                "Scrith Alloy": "120",
+                "Accumulator": "36"
             }
         }
     },
@@ -432,9 +432,9 @@
             "predecessor": "Robot",
             "cost": "$TODO",
             "ingredients": {
-                "Uru Alloy": "TODO",
-                "Vibranium Alloy": "TODO",
-                "Nuclear Capsule": "TODO"
+                "Uru Alloy": "80",
+                "Vibranium Alloy": "40",
+                "Nuclear Capsule": "40"
             }
         }
     },
@@ -448,8 +448,8 @@
             "predecessor": "Fusion Capsule",
             "cost": "$TODO",
             "ingredients": {
-                "Navigation Module": "TODO",
-                "Gravity Chamber": "TODO"
+                "Navigation Module": "100",
+                "Gravity Chamber": "1"
             }
         }
     },
@@ -463,9 +463,9 @@
             "predecessor": "Teleporter",
             "cost": "$TODO",
             "ingredients": {
-                "Collider": "TODO",
-                "Nuclear Reactor": "TODO",
-                "Fusion Capsule": "TODO"
+                "Collider": "16",
+                "Nuclear Reactor": "20",
+                "Fusion Capsule": "1"
             }
         }
     },
@@ -479,9 +479,9 @@
             "predecessor": "Fusion Reactor",
             "cost": "$TODO",
             "ingredients": {
-                "Space Probe": "TODO",
-                "Satellite Dish": "TODO",
-                "Teleporter": "TODO"
+                "Space Probe": "28",
+                "Satellite Dish": "40",
+                "Teleporter": "1"
             }
         }
     },
@@ -495,8 +495,8 @@
             "predecessor": "Subspace Relay",
             "cost": "$TODO",
             "ingredients": {
-                "Robot": "TODO",
-                "Fusion Reactor": "TODO"
+                "Robot": "40",
+                "Fusion Reactor": "2"
             }
         }
     },
@@ -510,9 +510,9 @@
             "predecessor": "Advanced Robot",
             "cost": "$TODO",
             "ingredients": {
-                "Subspace Relay": "TODO",
-                "Xynium Alloy": "TODO",
-                "Teleporter": "TODO"
+                "Subspace Relay": "2",
+                "Xynium Alloy": "400",
+                "Teleporter": "40"
             }
         }
     },
@@ -526,8 +526,8 @@
             "predecessor": "Advanced Teleporter",
             "cost": "$TODO",
             "ingredients": {
-                "Quolium Alloy": "TODO",
-                "Advanced Robot": "TODO"
+                "Quolium Alloy": "200",
+                "Advanced Robot": "2"
             }
         }
     },
@@ -541,8 +541,8 @@
             "predecessor": "Quantum CPU",
             "cost": "$TODO",
             "ingredients": {
-                "Luterium Alloy": "TODO",
-                "Advanced Teleporter": "TODO"
+                "Luterium Alloy": "160",
+                "Advanced Teleporter": "2"
             }
         }
     },
@@ -556,9 +556,9 @@
             "predecessor": "Deflector Shield",
             "cost": "$TODO",
             "ingredients": {
-                "Wind Turbine": "TODO",
-                "Fusion Reactor": "TODO",
-                "Quantum CPU": "TODO"
+                "Wind Turbine": "64",
+                "Fusion Reactor": "16",
+                "Quantum CPU": "2"
             }
         }
     },
@@ -572,9 +572,9 @@
             "predecessor": "Warp Core",
             "cost": "$TODO",
             "ingredients": {
-                "Advanced Battery": "TODO",
-                "Aqualite Alloy": "TODO",
-                "Deflector Shield": "TODO"
+                "Advanced Battery": "100",
+                "Aqualite Alloy": "400",
+                "Deflector Shield": "2"
             }
         }
     },
@@ -588,9 +588,9 @@
             "predecessor": "Deep Space Scanner",
             "cost": "$TODO",
             "ingredients": {
-                "Nuclear Reactor": "TODO",
-                "Platinum Bar": "TODO",
-                "Warp Core": "TODO"
+                "Nuclear Reactor": "20",
+                "Platinum Bar": "4.00K",
+                "Warp Core": "2"
             }
         }
     },
@@ -604,9 +604,9 @@
             "predecessor": "Antimatter Cell",
             "cost": "$TODO",
             "ingredients": {
-                "Quantum CPU": "TODO",
-                "Iridium Bar": "TODO",
-                "Deep Space Scanner": "TODO"
+                "Quantum CPU": "6",
+                "Iridium Bar": "4.00K",
+                "Deep Space Scanner": "2"
             }
         }
     },
@@ -620,9 +620,9 @@
             "predecessor": "Atmospheric Processor",
             "cost": "$TODO",
             "ingredients": {
-                "Warp Core": "TODO",
-                "Wraith Alloy": "TODO",
-                "Antimatter Cell": "TODO"
+                "Warp Core": "4",
+                "Wraith Alloy": "2.40K",
+                "Antimatter Cell": "2"
             }
         }
     },
@@ -636,9 +636,9 @@
             "predecessor": "Orbital Dock",
             "cost": "$0",
             "ingredients": {
-                "Deflector Shield": "TODO",
-                "Solar Panel": "TODO",
-                "Deep Space Scanner": "TODO"
+                "Deflector Shield": "8",
+                "Solar Panel": "400",
+                "Deep Space Scanner": "53"
             }
         }
     },
@@ -650,11 +650,11 @@
                 "Crafter"
             ],
             "predecessor": "Solar Collector",
-            "cost": "$TODO",
+            "cost": "$50.00N",
             "ingredients": {
-                "Deep Space Scanner": "TODO",
-                "Advanced Teleporter": "TODO",
-                "Orbital Dock": "TODO"
+                "Deep Space Scanner": "28",
+                "Advanced Teleporter": "140",
+                "Orbital Dock": "1"
             }
         }
     }

@@ -9,7 +9,7 @@
             "predecessor": null,
             "cost": "TODO",
             "ingredients": {
-                "Copper": "TODO"
+                "Copper": "300"
             }
         }
     },
@@ -23,7 +23,7 @@
             "predecessor": "Copper Bar",
             "cost": "TODO",
             "ingredients": {
-                "Iron": "TODO"
+                "Iron": "300"
             }
         }
     },
@@ -37,7 +37,7 @@
             "predecessor": "Iron Bar",
             "cost": "TODO",
             "ingredients": {
-                "Lead": "TODO"
+                "Lead": "300"
             }
         }
     },
@@ -51,7 +51,7 @@
             "predecessor": "Lead Bar",
             "cost": "TODO",
             "ingredients": {
-                "Silicon": "TODO"
+                "Silicon": "300"
             }
         }
     },
@@ -65,7 +65,7 @@
             "predecessor": "Silicon Bar",
             "cost": "TODO",
             "ingredients": {
-                "Aluminum": "TODO"
+                "Aluminum": "300"
             }
         }
     },
@@ -79,7 +79,7 @@
             "predecessor": "Aluminum Bar",
             "cost": "TODO",
             "ingredients": {
-                "Silver": "TODO"
+                "Silver": "300"
             }
         }
     },
@@ -93,7 +93,7 @@
             "predecessor": "Silver Bar",
             "cost": "TODO",
             "ingredients": {
-                "Gold": "TODO"
+                "Gold": "300"
             }
         }
     },
@@ -107,8 +107,8 @@
             "predecessor": "Gold Bar",
             "cost": "TODO",
             "ingredients": {
-                "Silver": "TODO",
-                "Copper Bar": "TODO"
+                "Silver Bar": "1",
+                "Copper Bar": "3"
             }
         }
     },
@@ -122,8 +122,8 @@
             "predecessor": "Bronze Bar",
             "cost": "TODO",
             "ingredients": {
-                "Lead Bar": "TODO",
-                "Iron Bar": "TODO"
+                "Lead Bar": "4",
+                "Iron Bar": "9"
             }
         },
         "alternativeRecipe": {
@@ -134,8 +134,8 @@
             "predecessor": "Bronze Bar",
             "cost": "TODO",
             "ingredients": {
-                "Diamond": "TODO",
-                "Iron Bar": "TODO"
+                "Diamond": "300",
+                "Iron Bar": "4"
             }
         }
     },
@@ -149,8 +149,8 @@
             "predecessor": "Steel Bar",
             "cost": "TODO",
             "ingredients": {
-                "Gold Bar": "TODO",
-                "Platinum": "TODO"
+                "Gold Bar": "1",
+                "Platinum": "300"
             }
         }
     },
@@ -164,8 +164,8 @@
             "predecessor": "Platinum Bar",
             "cost": "TODO",
             "ingredients": {
-                "Bronze Bar": "TODO",
-                "Titanium": "TODO"
+                "Bronze Bar": "1",
+                "Titanium": "300"
             }
         }
     },
@@ -179,8 +179,8 @@
             "predecessor": "Titanium Bar",
             "cost": "TODO",
             "ingredients": {
-                "Steel Bar": "TODO",
-                "Iridium": "TODO"
+                "Steel Bar": "1",
+                "Iridium": "300"
             }
         }
     },
@@ -194,8 +194,8 @@
             "predecessor": "Iridium Bar",
             "cost": "TODO",
             "ingredients": {
-                "Platinum Bar": "TODO",
-                "Palladium": "TODO"
+                "Platinum Bar": "1",
+                "Palladium": "300"
             }
         }
     },
@@ -209,8 +209,8 @@
             "predecessor": "Palladium Bar",
             "cost": "TODO",
             "ingredients": {
-                "Titanium Bar": "TODO",
-                "Osmium": "TODO"
+                "Titanium Bar": "1",
+                "Osmium": "300"
             }
         }
     },
@@ -224,8 +224,8 @@
             "predecessor": "Osmium Bar",
             "cost": "TODO",
             "ingredients": {
-                "Iridium Bar": "TODO",
-                "Rhodium": "TODO"
+                "Iridium Bar": "1",
+                "Rhodium": "300"
             }
         }
     },
@@ -239,8 +239,8 @@
             "predecessor": "Rhodium Bar",
             "cost": "TODO",
             "ingredients": {
-                "Palladium Bar": "TODO",
-                "Inerton": "TODO"
+                "Palladium Bar": "1",
+                "Inerton": "300"
             }
         }
     },
@@ -254,8 +254,8 @@
             "predecessor": "Inerton Alloy",
             "cost": "TODO",
             "ingredients": {
-                "Osmium Bar": "TODO",
-                "Quadium": "TODO"
+                "Osmium Bar": "1",
+                "Quadium": "300"
             }
         }
     },
@@ -269,8 +269,8 @@
             "predecessor": "Quadium Alloy",
             "cost": "TODO",
             "ingredients": {
-                "Rhodium Bar": "TODO",
-                "Scrith": "TODO"
+                "Rhodium Bar": "1",
+                "Scrith": "300"
             }
         }
     },
@@ -284,8 +284,8 @@
             "predecessor": "Scrith Alloy",
             "cost": "TODO",
             "ingredients": {
-                "Inerton Alloy": "TODO",
-                "Uru": "TODO"
+                "Inerton Alloy": "1",
+                "Uru": "300"
             }
         }
     },
@@ -299,8 +299,8 @@
             "predecessor": "Uru Alloy",
             "cost": "TODO",
             "ingredients": {
-                "Quadium Alloy": "TODO",
-                "Vibranium": "TODO"
+                "Quadium Alloy": "1",
+                "Vibranium": "300"
             }
         }
     },
@@ -314,8 +314,8 @@
             "predecessor": "Vibranium Alloy",
             "cost": "TODO",
             "ingredients": {
-                "Scrith Alloy": "TODO",
-                "Aether": "TODO"
+                "Scrith Alloy": "1",
+                "Aether": "300"
             }
         }
     },
@@ -329,8 +329,8 @@
             "predecessor": "Aether Alloy",
             "cost": "TODO",
             "ingredients": {
-                "Uru Alloy": "TODO",
-                "Viterium": "TODO"
+                "Uru Alloy": "1",
+                "Viterium": "300"
             }
         }
     },
@@ -344,8 +344,8 @@
             "predecessor": "Viterium Alloy",
             "cost": "TODO",
             "ingredients": {
-                "Vibranium Alloy": "TODO",
-                "Xynium": "TODO"
+                "Vibranium Alloy": "2",
+                "Xynium": "450"
             }
         }
     },
@@ -359,8 +359,8 @@
             "predecessor": "Xynium Alloy",
             "cost": "TODO",
             "ingredients": {
-                "Aether Alloy": "TODO",
-                "Quolium": "TODO"
+                "Aether Alloy": "2",
+                "Quolium": "450"
             }
         }
     },
@@ -374,8 +374,8 @@
             "predecessor": "Quolium Alloy",
             "cost": "TODO",
             "ingredients": {
-                "Viterium Alloy": "TODO",
-                "Luterium": "TODO"
+                "Viterium Alloy": "2",
+                "Luterium": "450"
             }
         }
     },
@@ -389,8 +389,8 @@
             "predecessor": "Luterium Alloy",
             "cost": "TODO",
             "ingredients": {
-                "Xynium Alloy": "TODO",
-                "Wraith": "TODO"
+                "Xynium Alloy": "2",
+                "Wraith": "450"
             }
         }
     },
@@ -404,8 +404,8 @@
             "predecessor": "Wraith Alloy",
             "cost": "TODO",
             "ingredients": {
-                "Quolium Alloy": "TODO",
-                "Aqualite": "TODO"
+                "Quolium Alloy": "2",
+                "Aqualite": "450"
             }
         }
     },
@@ -419,8 +419,8 @@
             "predecessor": "Aqualite Alloy",
             "cost": "TODO",
             "ingredients": {
-                "Wraith Alloy": "TODO",
-                "Opalite": "TODO"
+                "Wraith Alloy": "2",
+                "Opalite": "450"
             }
         }
     },
@@ -434,8 +434,8 @@
             "predecessor": "Opalite Alloy",
             "cost": "$70.00T",
             "ingredients": {
-                "Aqualite Alloy": "TODO",
-                "Celestite": "TODO"
+                "Aqualite Alloy": "3",
+                "Celestite": "450"
             }
         }
     },
@@ -449,8 +449,8 @@
             "predecessor": "Celestite Alloy",
             "cost": "$120.00T",
             "ingredients": {
-                "Opalite Alloy": "TODO",
-                "Ignium": "TODO"
+                "Opalite Alloy": "3",
+                "Ignium": "450"
             }
         }
     }
